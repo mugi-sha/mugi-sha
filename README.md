@@ -104,6 +104,16 @@ My current focus is strengthening my skills in **full-stack development, cloud d
 
 # 🚀 Featured Projects
 
+## 🌐 [My Portfolio](https://dave-portfolio-gules.vercel.app)
+
+A modern full-stack developer portfolio built with React, Vite, Tailwind CSS, Three.js, and Framer Motion. Features 3D animations, responsive design, and seamless user experience.
+
+**Technologies:** `React` `Vite` `Tailwind CSS` `Three.js` `Framer Motion`
+
+**Live:** [dave-portfolio-gules.vercel.app](https://dave-portfolio-gules.vercel.app) | **Repo:** [github.com/mugi-sha/dave-portfolio](https://github.com/mugi-sha/dave-portfolio)
+
+---
+
 ## 🚗 Car Parking Payment System
 
 A software solution designed to manage vehicle parking and payment operations.
@@ -295,6 +305,9 @@ I want to build technology that goes beyond simply working — technology that *
 
 <p align="center">
 
+<a href="https://dave-portfolio-gules.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-dave--portfolio-80db66?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 <a href="https://github.com/mugi-sha">
 <img src="https://img.shields.io/badge/GitHub-mugi--sha-181717?style=for-the-badge&logo=github" />
 </a>
